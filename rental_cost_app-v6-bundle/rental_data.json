@@ -1,0 +1,238 @@
+{
+  "googleMapsApiKey": "",
+  "constants": {
+    "SCOOTER_KM_PER_L": 30.0,
+    "CAR_KM_PER_L": 12.0,
+    "FUEL_PRICE_PER_L": 35.0,
+    "TPASS_MONTHLY_RATE": 1200,
+    "TOP_FLOOR_MULTIPLIER": 1.15,
+    "WEEKS_PER_MONTH": 4.33,
+    "DEFAULT_WORK_DAYS": 22
+  },
+  "properties": [
+    {
+      "id": "prop_demo_1",
+      "name": "範例A：中山區雙連站套房 (一度6元)",
+      "address": "台北市中山區民生西路45巷",
+      "listingUrl": "",
+      "lifeTags": [
+        "近捷運",
+        "便利商店/超商",
+        "傳統市場/夜市"
+      ],
+      "sourceText": "租金15000元/月，地址：台北市中山區民生西路45巷，管理費1000元/月，電費一度6元，包水含網路，押金二個月",
+      "explicitCosts": {
+        "monthlyRent": 15000,
+        "managementFee": 1000,
+        "waterFee": 0,
+        "internetFee": 0,
+        "parkingFee": 0
+      },
+      "includedAmenities": {
+        "hasInternet": true,
+        "hasWater": true,
+        "hasElectricity": false,
+        "isTopFloorAdd": false
+      },
+      "electricityRule": {
+        "type": "FIXED_FLAT",
+        "summerRate": 6.0,
+        "nonSummerRate": 6.0,
+        "acOnlyRatio": 0.65,
+        "sharedMonthlyFee": 0
+      },
+      "depositMonths": 2,
+      "agentFee": 0
+    },
+    {
+      "id": "prop_demo_2",
+      "name": "範例B：板橋江子翠電梯套房 (台電計費)",
+      "address": "新北市板橋區文化路二段182巷",
+      "listingUrl": "",
+      "lifeTags": [
+        "近捷運",
+        "全聯/超市",
+        "垃圾代收"
+      ],
+      "sourceText": "月租16500元，地址：新北市板橋區文化路二段182巷，管理費800元，依台電帳單計費，水費100元/月，無附網路，押金2個月",
+      "explicitCosts": {
+        "monthlyRent": 16500,
+        "managementFee": 800,
+        "waterFee": 100,
+        "internetFee": 0,
+        "parkingFee": 0
+      },
+      "includedAmenities": {
+        "hasInternet": false,
+        "hasWater": false,
+        "hasElectricity": false,
+        "isTopFloorAdd": false
+      },
+      "electricityRule": {
+        "type": "TAIPOWER",
+        "summerRate": 0.0,
+        "nonSummerRate": 0.0,
+        "acOnlyRatio": 0.65,
+        "sharedMonthlyFee": 200
+      },
+      "depositMonths": 2,
+      "agentFee": 8250
+    },
+    {
+      "id": "prop_demo_3",
+      "name": "範例C：古亭站全包套房 (包水電網路)",
+      "address": "台北市中正區羅斯福路二段70號",
+      "listingUrl": "",
+      "lifeTags": [
+        "近捷運",
+        "學區/校園",
+        "商圈/百貨"
+      ],
+      "sourceText": "月租18500元，地址：台北市中正區羅斯福路二段70號，租金包水電網路，免管理費，押金2個月",
+      "explicitCosts": {
+        "monthlyRent": 18500,
+        "managementFee": 0,
+        "waterFee": 0,
+        "internetFee": 0,
+        "parkingFee": 0
+      },
+      "includedAmenities": {
+        "hasInternet": true,
+        "hasWater": true,
+        "hasElectricity": true,
+        "isTopFloorAdd": false
+      },
+      "electricityRule": {
+        "type": "INCLUDED",
+        "summerRate": 0.0,
+        "nonSummerRate": 0.0,
+        "acOnlyRatio": 0.65,
+        "sharedMonthlyFee": 0
+      },
+      "depositMonths": 2,
+      "agentFee": 0
+    },
+    {
+      "id": "prop_1796824073284",
+      "name": "西門町.獨立套房.交通便利",
+      "address": "萬華區成都路",
+      "listingUrl": "https://rent.591.com.tw/22371155",
+      "lifeTags": [
+        "近捷運",
+        "便利商店/超商",
+        "傳統市場/夜市",
+        "公園綠地",
+        "學區/校園",
+        "商圈/百貨",
+        "可開伙",
+        "可養寵物"
+      ],
+      "sourceText": "西門町.獨立套房.交通便利\n影片賞屋\n近捷運\n拎包入住\n近商圈\n隨時可遷入\n獨立套房5坪\n3F/5F公寓\n9,000 元/月 押金二個月租金 \n租金含管理費、網路、第四台、清潔費總支出試算\n位置與周邊\n地址:萬華區成都路\n\n交通\n距\n西門站\n393公尺\n\n距\n西門國小站\n81公尺\n\n距\n昆明街站\n93公尺\n\n生活\n距\n曼巴複合式餐酒館\n12公尺\n\n距\nWHY NOT休閒包西門誠品專櫃\n113公尺\n\n附近有20家購物中心，20家餐廳\n\n教育\n距\n臺北市萬華區西門國民小學\n82公尺\n\n距\n東吳大學城中校區\n735公尺\n\n附近有18所國小，8所國中，2所大學\n\n租住與設備\n租住說明\n\n最短租期\n一年\n身份要求\n學生、上班族\n可遷入日\n可隨時遷入\n性別\n此房屋男女皆可租住\n養寵物\n不可養寵物\n開伙\n不可開伙\n提供設備/家具\n\n屋況介紹\n\n代理人: 李先生\n\n2008年加入591\n\n打電話\n近西門捷運站.鄰西門町鬧區..環境優美.安靜.治安良好.停車方便\n交通便利至西門站只需步行5分鐘.沒有對外窗\n\n專人清理垃圾.\n附近有便利商店、傳統市場、百貨公司、公園綠地、學校、醫療機構、夜市。\n房屋詳情\n基礎資料\n產權登記\n房屋已辦產權登記\n法定用途\n見使照\n可使用面積\n5坪\n建物面積\n見使照\n屋齡\n-\n電梯\n無\n裝潢程度\n簡易裝潢\n裝潢時間\n三年以上\n其他特色\n影片賞屋、近捷運、拎包入住、近商圈、隨時可遷入\n房屋價格\n總支出試算>\n租金\n9,000元/月\n押金\n二個月租金\n租金含\n管理費、網路、第四台、清潔費",
+      "explicitCosts": {
+        "monthlyRent": 9000,
+        "managementFee": 0,
+        "waterFee": 100,
+        "internetFee": 0,
+        "parkingFee": 0
+      },
+      "includedAmenities": {
+        "hasInternet": true,
+        "hasWater": false,
+        "hasElectricity": false,
+        "isTopFloorAdd": false
+      },
+      "electricityRule": {
+        "type": "FIXED_FLAT",
+        "summerRate": 5.0,
+        "nonSummerRate": 5.0,
+        "acOnlyRatio": 0.65,
+        "sharedMonthlyFee": 0
+      },
+      "depositMonths": 2,
+      "agentFee": 0
+    }
+  ],
+  "habits": {
+    "globalHabits": {
+      "summerMonthlyKwh": 250,
+      "nonSummerMonthlyKwh": 120,
+      "acDailyHoursSummer": 4.0,
+      "acDailyHoursNonSummer": 2.0,
+      "acWatts": 1200,
+      "acDaysPerMonth": 10,
+      "neededInternetCost": 500,
+      "monthlyMiscCost": 0,
+      "workDaysPerMonth": 22
+    },
+    "propertySpecific": {
+      "prop_demo_1": {
+        "mainTransport": "機車",
+        "mainTransportCustom": "",
+        "subTransport": "公車",
+        "subTransportCustom": "",
+        "originAddress": "台北市中山區民生西路45巷",
+        "destAddress": "大安區忠孝東路四段148號",
+        "oneWayKm": 5.67,
+        "workDaysPerMonth": 22,
+        "monthlyCommuteCost": 1045,
+        "extraDestinations": [
+          {
+            "label": "百貨公司",
+            "addressOrNote": "",
+            "mode": "機車",
+            "oneWayKm": 10.0,
+            "weeklyVisits": 1.0
+          }
+        ],
+        "calcNote": "[OSRM 路網] 單程 5.67km｜機車 249.5km/月 ÷ 30km/L = 8L × 35元 = $280 + 公車1段票(15元)×2趟×22天 = $660 + 多目的地加權($105：百貨公司(機車，每週1次≈4趟/月 $105)) = $1,045"
+      },
+      "prop_demo_2": {
+        "mainTransport": "捷運月票(TPASS)",
+        "mainTransportCustom": "",
+        "subTransport": "公車",
+        "subTransportCustom": "",
+        "originAddress": "新北市板橋區文化路二段182巷",
+        "destAddress": "台北市信義區市府路45號",
+        "oneWayKm": 12.28,
+        "workDaysPerMonth": 22,
+        "monthlyCommuteCost": 1200,
+        "extraDestinations": [],
+        "calcNote": "[OSRM 路網] 單程 12.28km｜捷運月票(TPASS) 固定 $1,200/月"
+      },
+      "prop_demo_3": {
+        "mainTransport": "機車",
+        "mainTransportCustom": "",
+        "subTransport": "無",
+        "subTransportCustom": "",
+        "originAddress": "台北市中正區羅斯福路二段70號",
+        "destAddress": "台北市信義區市府路45號",
+        "oneWayKm": 5.16,
+        "workDaysPerMonth": 22,
+        "monthlyCommuteCost": 280,
+        "extraDestinations": [],
+        "calcNote": "[OSRM 路網] 單程 5.16km｜機車 227.0km/月 ÷ 30km/L = 8L × 35元 = $280"
+      },
+      "prop_1796824073284": {
+        "mainTransport": "機車",
+        "mainTransportCustom": "",
+        "subTransport": "無",
+        "subTransportCustom": "",
+        "originAddress": "萬華區成都路",
+        "destAddress": "",
+        "oneWayKm": 10.0,
+        "workDaysPerMonth": 22,
+        "monthlyCommuteCost": 1045,
+        "extraDestinations": [
+          {
+            "label": "健身房",
+            "addressOrNote": "",
+            "mode": "捷運",
+            "oneWayKm": 5.0,
+            "weeklyVisits": 3.0
+          }
+        ],
+        "calcNote": "依單程 10.0km × 22天 計算｜機車 440.0km/月 ÷ 30km/L = 15L × 35元 = $525 + 多目的地加權($520：健身房(捷運，每週3次≈13趟/月 $520)) = $1,045"
+      }
+    }
+  }
+}
